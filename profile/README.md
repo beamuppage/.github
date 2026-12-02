@@ -14,8 +14,8 @@ The ultra-fast creator bio-link and micro-site platform powered by DigiWebscape 
 | **Platform Take on Tips / Sales**| **0% (Direct Checkout)** | Up to 12% + Gateway Fees |
 
 ### 🚀 Repositories & Tools
-- **[beamup-cli](https://github.com/beamuppage/beamup-cli)**: Deploy markdown notes and static sites directly to `yourname.beamup.page` in <10 seconds.
-- **[beamup-themes](https://github.com/beamuppage/beamup-themes)**: Open aesthetic presets: Neon Horizon, Solar Minimalist, Editorial Mesh, and Titanium Flagship.
-- **[beamup-edge-templates](https://github.com/beamuppage/beamup-edge-templates)**: Pre-built templates for developers, podcasters, writers, and consultants.
+- [Sign up](https://beamup.page)
+- [Technical Docs](https://digiwebscape.com/beamup)
+- [MCP Integration](https://github.com/DigiWebscape/mcp)
 
 Claim your free username: [beamup.page](https://beamup.page)
