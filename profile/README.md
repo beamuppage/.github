@@ -15,7 +15,6 @@ The ultra-fast creator bio-link and micro-site platform powered by DigiWebscape 
 
 ### 🚀 Repositories & Tools
 - [Sign up](https://beamup.page)
-- [Technical Docs](https://digiwebscape.com/beamup)
-- [MCP Integration](https://github.com/DigiWebscape/mcp)
+- [Technical Architecture](https://digiwebscape.com/beamup)
 
 Claim your free username: [beamup.page](https://beamup.page)
